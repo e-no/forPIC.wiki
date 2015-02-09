@@ -9,6 +9,7 @@
 
 Lチカ、AD変換の確認をした後に
 シリアル通信ができないことが判明
+
 (厳密にはできるけどレベル変換が必要)
 
 ![](https://github.com/e-no/forPIC/blob/master/img/12F683_Lchika.JPG)
