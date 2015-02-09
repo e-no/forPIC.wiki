@@ -20,3 +20,10 @@ Lチカとシリアル通信ができた。
 
 ![](https://github.com/e-no/forPIC/blob/master/img/12F1822_serial.JPG)
 
+
+シリアル通信確認できたから
+12F683でできてたAD変換のプログラムを入れてみたけどダメだった
+なんでだろう
+
+![](https://github.com/e-no/forPIC/blob/master/img/12F1822_debug.jpg)
+
