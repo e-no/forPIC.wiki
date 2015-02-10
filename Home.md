@@ -11,3 +11,9 @@
 #[**12F1822**](https://github.com/e-no/forPIC/wiki/12F1822)
 
 
+
+/*note*/
+IDE:MPLAB X IDE (ver 2.30)
+compiler:XC8 (ver 1.33)
+
+//コンパイラのインストール時、インストールが進まず、エラーを吐くときはフォントサイズを下げること
