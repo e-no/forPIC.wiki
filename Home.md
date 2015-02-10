@@ -17,7 +17,7 @@
 
 **1.  VPP/MCLR (Vpp:プログラミング電圧、PICKit3から12V出る)**
 
-**2. 　VDD Target(5V)**
+**2. VDD Target(5V)**
 
 **3.  VSS Ground**
 
