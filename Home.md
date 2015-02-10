@@ -12,7 +12,7 @@
 
 
 
-/*note*/
+**# Note**
 IDE:MPLAB X IDE (ver 2.30)
 compiler:XC8 (ver 1.33)
 
