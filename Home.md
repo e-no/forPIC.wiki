@@ -12,7 +12,7 @@
 
 
 
-#[**Note**]
+#**Note**
 
 _**IDE:MPLAB X IDE (ver 2.30)**_
 
